@@ -1,1 +1,1 @@
-Welcome to the mdcore wiki!
+Welcome to the Atomistica wiki!
