@@ -1,6 +1,5 @@
 The following example shows how to use the neighbor list in Python.
 
-    from atomistica import Tersoff
     import atomistica.native as native
     
     # Load you atoms object
