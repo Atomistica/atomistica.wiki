@@ -1,5 +1,6 @@
 The following example shows how to use the neighbor list in Python.
 
+    ```python
     import atomistica.native as native
     
     # Load you atoms object
@@ -34,3 +35,4 @@ The following example shows how to use the neighbor list in Python.
     # Example 2: Compute pair distribution function up to *cutoff* with
     # number of bins *nbins*
     hist, bin_edges = np.histogram(r_list, bins=nbins, range=[0.0, cutoff])
+    ```
