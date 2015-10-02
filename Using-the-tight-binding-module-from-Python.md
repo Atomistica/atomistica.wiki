@@ -1,6 +1,6 @@
 ###### Calculations without charge self-consistency
 
-Atomistica's ASE interface exposes a simplified interface to the tight-binding module that can be used for calculations that do not require charge self-consistency. The parameter `width` determines the electronic temperature. There is an additional parameter `database_folder` that can be used to specify the location of the Slaster-Koster database. The default is to use the current folder.
+Atomistica's ASE interface exposes a simplified interface to the tight-binding module that can be used for calculations that do not require charge self-consistency.
 
 ```python
 from atomistica import TightBinding
@@ -9,6 +9,8 @@ c = TightBinding(width=0.01)
 a.set_calculator(c)
 ...
 ```
+
+The parameter `width` determines the electronic temperature. There is an additional parameter `database_folder` that can be used to specify the location of the Slaster-Koster database. The default is to use the current folder.
 
 ###### Charge self-consistent calculations
 
@@ -29,3 +31,5 @@ c = Atomistica([TightBinding(SolverLAPACK=dict(electronic_T = 0.01),
                avgn=1000)
 a.set_calculator(c)
 ```
+
+In the above example `SolverLAPACK` can be replaced by `SolverCP` (with an empty dictionary because it does not take any parameters). `SolverCP` is an implementation of the [canonical purification solver by Palser & Manolopoulos](http://dx.doi.org/10.1103/PhysRevB.58.12704) implemented for dense matrices and non-orthogonal systems. For dense matrices, LAPACK is generally faster than canonical purification.
