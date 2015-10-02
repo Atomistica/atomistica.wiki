@@ -14,7 +14,7 @@ The parameter `width` determines the electronic temperature. There is an additio
 
 ###### Charge self-consistent calculations
 
-For self-consistent calculations the native Atomistica interface needs to be used to piece together tight-binding and Coulomb solvers. The Coulomb solver consists of a long-ranged and a short-ranged part. Currently only direct summation is supported for the long-ranged part. The short ranged part can be used to specify either Slater or Gaussian charges.
+For self-consistent calculations the native Atomistica interface needs to be used to piece together tight-binding and Coulomb solvers. The Coulomb solver consists of a long-ranged and a short-ranged part. Currently only direct summation (`DirectCoulomb`) is supported for the long-ranged part. The short ranged part can be used to specify either Slater (`SlaterCharges`) or Gaussian (`GaussianCharges`) charges and requires a `cutoff` parameter.
 
 ```python
 from atomistica import Atomistica
