@@ -1,3 +1,5 @@
+Note: There is an equivalent standalone implementation of this neighbor list available in [matscipy](https://github.com/libAtoms/matscipy).
+
 The following example shows how to use the neighbor list in Python.
 
 ```python
