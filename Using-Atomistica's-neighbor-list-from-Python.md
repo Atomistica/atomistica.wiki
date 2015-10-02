@@ -1,4 +1,4 @@
-Note: There is an equivalent standalone implementation of this neighbor list available in [matscipy](https://github.com/libAtoms/matscipy).
+Note: There is an equivalent standalone implementation of this neighbor list available in [matscipy](https://github.com/libAtoms/matscipy) that is easier to use than Atomistica's.
 
 The following example shows how to use the neighbor list in Python.
 
