@@ -20,7 +20,7 @@ For self-consistent calculations the native Atomistica interface needs to be use
 from atomistica import Atomistica
 from atomistica.native import TightBinding, DirectCoulomb, SlaterCharges
 
-c = Atomistica([TightBinding(SolverLAPACK=dict(electronic_T = 0.01),
+c = Atomistica([TightBinding(SolverLAPACK=dict(electronic_T=0.01),
                              SCC=dict(dq_crit=1e-4,
                                       mixing=0.1,
                                       andersen_memory=4,
@@ -33,3 +33,5 @@ a.set_calculator(c)
 ```
 
 In the above example `SolverLAPACK` can be replaced by `SolverCP` (with an empty dictionary because it does not take any parameters). `SolverCP` is an implementation of the [canonical purification solver by Palser & Manolopoulos](http://dx.doi.org/10.1103/PhysRevB.58.12704) implemented for dense matrices and non-orthogonal systems. For dense matrices, LAPACK is generally faster than canonical purification.
+
+`SCC` enables [Andersen mixing](http://dx.doi.org/10.1006/jcph.1996.0059) for charge self-consistency. The `mixing` and `andersen_memory` parameters can be used to tune speed of convergence. Good values for `andersen_mixing` are generally between 2 and 5.
