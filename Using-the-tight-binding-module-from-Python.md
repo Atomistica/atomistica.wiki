@@ -18,14 +18,14 @@ For self-consistent calculations the native Atomistica interface needs to be use
 from atomistica import Atomistica
 from atomistica.native import TightBinding, DirectCoulomb, SlaterCharges
 
-c = Atomistica([TightBinding(SolverLAPACK = dict(electronic_T = 0.01),
-                             SCC = dict(dq_crit = 1e-4,
-                                        mixing = 0.1,
-                                        andersen_memory = 4,
-                                        maximum_iterations = 250,
-                                        log = True)),
+c = Atomistica([TightBinding(SolverLAPACK=dict(electronic_T = 0.01),
+                             SCC=dict(dq_crit=1e-4,
+                                      mixing=0.1,
+                                      andersen_memory=4,
+                                      maximum_iterations=250,
+                                      log=True)),
                 DirectCoulomb(),
                 SlaterCharges(cutoff=10.0)],
-               avgn = 1000)
+               avgn=1000)
 a.set_calculator(c)
 ```
