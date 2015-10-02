@@ -10,7 +10,7 @@ a.set_calculator(c)
 ...
 ```
 
-The parameter `width` determines the electronic temperature. There is an additional parameter `database_folder` that can be used to specify the location of the Slaster-Koster database. The default is to use the current folder. Atomistica currently supports reading of (Hotbit)[https://trac.cc.jyu.fi/projects/hotbit], (DFTB)[http://www.dftb.org] and BOPFOX Slater-Koster tables.
+The parameter `width` determines the electronic temperature. There is an additional parameter `database_folder` that can be used to specify the location of the Slaster-Koster database. The default is to use the current folder. Atomistica currently supports reading of [Hotbit](https://trac.cc.jyu.fi/projects/hotbit), [DFTB](http://www.dftb.org) and BOPFOX Slater-Koster tables.
 
 ###### Charge self-consistent calculations
 
