@@ -33,4 +33,4 @@ a.set_calculator(c)
 
 In the above example `SolverLAPACK` can be replaced by `SolverCP` (with an empty dictionary because it does not take any parameters). `SolverCP` is an implementation of the [canonical purification solver by Palser & Manolopoulos](http://dx.doi.org/10.1103/PhysRevB.58.12704) implemented for dense matrices and non-orthogonal systems. For dense matrices, LAPACK is generally faster than canonical purification.
 
-`SCC` enables [Andersen mixing](http://dx.doi.org/10.1006/jcph.1996.0059) for charge self-consistency. The `mixing` and `andersen_memory` parameters can be used to tune speed of convergence. Good values for `andersen_mixing` are generally between 2 and 5.
+`SCC` enables [Andersen mixing](http://dx.doi.org/10.1006/jcph.1996.0059) for charge self-consistency. The `mixing` and `andersen_memory` parameters can be used to tune speed of convergence. Good values for `mixing` are between 0.05 and 0.3 and good values for `andersen_memory` are between 2 and 5.
